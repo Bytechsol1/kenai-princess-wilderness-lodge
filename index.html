@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kenai Princess Wilderness Lodge</title>
+    <meta name="description" content="Kenai Princess Wilderness Lodge - Cooper Landing, Alaska" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'forest': {
+                50: '#f2fcf5',
+                100: '#e1f8e8',
+                200: '#c3ecd2',
+                300: '#95dbb3',
+                400: '#5fc08e',
+                500: '#39a473',
+                600: '#28835b',
+                700: '#23684a',
+                800: '#1f523d',
+                900: '#1a4435',
+              },
+              'wood': {
+                50: '#fbf7f1',
+                100: '#f5eadb',
+                200: '#ebd3b6',
+                300: '#decba5', // Light wood
+                400: '#d4a373',
+                500: '#b07d4b',
+                600: '#946138',
+                700: '#7a4c2f',
+                800: '#643f2a', // Dark wood
+                900: '#533525',
+              }
+            },
+            fontFamily: {
+              serif: ['Merriweather', 'serif'],
+              sans: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-wood-50 text-stone-800 font-sans antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
